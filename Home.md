@@ -1,1 +1,9 @@
 Welcome to the pin-news wiki!
+## Data Model
+
+## API reference
+
+## Preference Model
+* Topic - Sports, Finance...
+* Source - CNN, BBC...
+* Time - newest ...
