@@ -2,13 +2,14 @@ Welcome to the pin-news wiki!
 ## Data Model
 
 ## API reference
+## Recommendation Service
 
-## Preference Model
+### Preference Model
 * Topic - Sports, Finance...
 * Source - CNN, BBC...
 * Time - newest ...
 
-### Time Decay Model
+#### Time Decay Model
 * Topic based
 * Based on user's clicks
 * More weight on more recent activities
