@@ -28,3 +28,8 @@ Welcome to the pin-news wiki!
 * A/B Test
 * Pre-load/Pre-fetch
 * Future product
+
+### Why using a separate processor?
+* Click log processing is not necessarily a synchronized step
+* We don't want to wait for processing the log
+* Click logs processing may be time consuming
