@@ -31,5 +31,4 @@ Welcome to the pin-news wiki!
 
 ### Why using a separate processor?
 * Click log processing is not necessarily a synchronized step
-* We don't want to wait for processing the log
-* Click logs processing may be time consuming
+* We don't want to wait for processing the log, since click logs processing may be time consuming
